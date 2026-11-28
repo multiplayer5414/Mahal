@@ -1,6 +1,6 @@
 const http=require('http'),fs=require('fs'),path=require('path'),{WebSocketServer}=require('ws');
 // Ayarlar: oyunu buradan dengeleyebilirsin
-const MIN=4,ROUND=120,MEET=120,MOVE=5,MAXR=6,DECAY=15,PERM=15,COOL=45; // PERM: 30 sn tamir edilmezse kalıcı hasar, COOL: aynı sisteme tekrar sabotaj bekleme (sn)
+const MIN=2,ROUND=120,MEET=120,MOVE=5,MAXR=6,DECAY=15,PERM=15,COOL=45; // PERM: 30 sn tamir edilmezse kalıcı hasar, COOL: aynı sisteme tekrar sabotaj bekleme (sn)
 const ROOMS=['Oksijen','Motor','Enerji','İletişim','Güvenlik','Kontrol','Kamera'];
 const POOL=[['Oksijen','Filtreyi temizle','filtre'],['Oksijen','Vanayı çevir','vana'],['Oksijen','CO2 ayarla','co2'],
 ['Motor','Yakıt ikmali','yakit'],['Motor','Pistonları senkronla','piston'],['Motor','Dişlileri eşle','disli'],
